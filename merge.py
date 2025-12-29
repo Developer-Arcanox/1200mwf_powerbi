@@ -1,4 +1,6 @@
+import numpy as np
 import pandas as pd
+
 
 df1 = pd.DataFrame(
     {
@@ -12,6 +14,7 @@ df2 = pd.DataFrame(
         "Salary": [50000, 60000, 70000],
     }
 )
+
 
 
 # df_merge = pd.merge(df1, df2, how="inner", on="ID")
